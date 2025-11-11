@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>428的自我介紹 - 功能展示</title> <link rel="stylesheet" href="midterm.css">
+</head>
+<body>
+    <header>
+        <h1>428的鬼畫符</h1>
+        <p>來給各位看看我的審美多麼的糟糕</p>
+    </header>
+    
+    <nav class="navbar">
+        <ul>
+            <li><a href="index.html">首頁 (Home)</a></li>
+            <li><a href="about.html">關於我 (About)</a></li>
+            <li><a href="gallery.html">好歌推薦 (Good Song)</a></li>
+            <li><a href="showcase.html" class="active">功能展示 (Showcase)</a></li> <li><a href="contact.html">聯絡我 (Contact)</a></li>
+        </ul>
+    </nav>
+    
+    <main class="content">
+        <h2>公審我的審美觀</h2>
+        
+        <section class="showcase-section">
+    <h3 data-lang-key="table_h3">1. 我的課表(114-1)</h3>
+    <p data-lang-key="table_p">北科高中，學分滿滿滿......</p>
+    
+    <div class="table-controls">
+        <strong data-lang-key="table_label_width">寬度:</strong>
+        <button id="btn-width-200" data-lang-key="table_btn_w200">200px</button>
+        <button id="btn-width-500" data-lang-key="table_btn_w500">500px</button>
+        
+        <strong data-lang-key="table_label_border">邊框/間距:</strong>
+        <button id="btn-border-1" data-lang-key="table_btn_b1">1px</button>
+        <button id="btn-border-10" data-lang-key="table_btn_b10">10px</button>
+        <button id="btn-border-20" data-lang-key="table_btn_b20">20px</button>
+        
+        <strong data-lang-key="table_label_bg">背景色 (不含標題):</strong>
+        <button id="btn-bg-light" data-lang-key="table_btn_bg_light">亮色</button>
+        <button id="btn-bg-dark" data-lang-key="table_btn_bg_dark">暗色</button>
+        
+        <strong data-lang-key="table_label_reset">重設:</strong>
+        <button id="btn-reset-style" data-lang-key="table_btn_reset">全部重設</button>
+    </div>
+    
+    <table class="style-table" id="my-table">
+        <thead>
+            <tr>
+                <th>節次</th>
+                <th>一</th>
+                <th>二</th>
+                <th>三</th>
+                <th>四</th>
+                <th>五</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <th>1</th> <td rowspan="2" class="class-data-structure">資料結構</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr>
+                <th>2</th> <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr>
+                <th>3</th> <td rowspan="2" class="class-comp-network">計算機網路</td>
+                <td rowspan="2" class="class-homeroom">班會及<br>導師時間</td>
+                <td rowspan="2" class="class-psychology">正向心理學</td>
+                <td rowspan="2" class="class-oop">物件導向<br>程式設計</td>
+                <td></td>
+            </tr>
+            <tr>
+                <th>4</th> <td></td>
+            </tr>
+            <tr>
+                <th>5</th> <td rowspan="2" class="class-english">進階專業英文<br>文-電資(一)</td>
+                <td class="class-data-structure">資料結構</td>
+                <td class="class-comp-network">計算機網路</td>
+                <td rowspan="2" class="class-music">音樂概論</td>
+                <td rowspan="2" class="class-web-design">網頁程式設計</td>
+            </tr>
+            <tr>
+                <th>6</th> <td rowspan="2" class="class-pe">體育</td>
+                <td class="class-oop">物件導向<br>程式設計</td>
+                </tr>
+            <tr>
+                <th>7</th> <td></td>
+                <td rowspan="2" class="class-comp-org">計算機組織</td>
+                <td rowspan="3" class="class-android">Android<br>應用程式開發</td>
+                <td></td>
+            </tr>
+            <tr>
+                <th>8</th> <td></td>
+                <td class="class-comp-org">計算機組織</td>
+                <td></td>
+            </tr>
+            <tr>
+                <th>9</th> <td></td>
+                <td></td>
+                <td class="class-web-design">網頁程式設計</td>
+                <td></td>
+            </tr>
+        </tbody>
+    </table>
+</section>
+
+        <section class="showcase-section">
+            <h3>2.我的日常(發癲)照片 </h3>
+            <p>給各位獻醜了( ◕‿‿◕ )</p>
+            
+            <div class="polaroid-container">
+                <div class="polaroid-frame">
+                    <img src="img1.jpg" alt="展示圖片 1" id="polaroid-image">
+                    
+                    <div class="polaroid-caption">
+                        <p id="image-caption-text">這是第一張圖片的說明</p>
+                    </div>
+                </div>
+                
+                <div class="switcher-controls">
+                    <button id="btn-prev-image">« 上一張 (Previous)</button>
+                    <span id="image-counter">Image 1 of 5</span>
+                    <button id="btn-next-image">下一張 (Next) »</button>
+                </div>
+            </div>
+        </section>
+
+        <section class="showcase-section">
+    <h3 data-lang-key="canvas_h3">3. 為了分數而畫出來的(一坨)</h3>
+    <p data-lang-key="canvas_p">我也不知道我畫了什麼。(一坨)</p>
+    
+    <canvas id="dream-canvas" width="800" height="400" data-lang-key="canvas_fallback">
+    </canvas>
+</section>
+        
+    </main>
+    <footer>
+        <p>&copy; 本網站沒有任何冠名贊助播出</p>
+    </footer>
+
+    <script src="midterm.js"></script>
+</body>
+</html>

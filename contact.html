@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>428的自我介紹 - 聯絡我</title> <link rel="stylesheet" href="midterm.css">
+</head>
+<body>
+    <header>
+        <h1>428的聯繫方式</h1>
+        <p>歡迎mail給我 我是不會回的</p>
+    </header>
+    
+    <nav class="navbar">
+        <ul>
+            <li><a href="index.html">首頁 (Home)</a></li>
+            <li><a href="about.html">關於我 (About)</a></li>
+            <li><a href="gallery.html">好歌推薦 (Good Song)</a></li>
+            <li><a href="showcase.html">功能展示 (Showcase)</a></li>
+            <li><a href="contact.html" class="active">聯絡我 (Contact)</a></li> </ul>
+    </nav>
+    
+    <main class="content">
+        <h2>聯絡我 (Contact)</h2>
+        <p>
+            這個表單目前沒有後端功能 (因為限制只能使用 HTML/CSS/JS)，
+            所以就算填完了什麼事也不會發生öㅅö。
+        </p>
+
+        <form class="contact-form" action="#" method="get">
+            <div class="form-group">
+                <label for="name">您的姓名：</label>
+                <input type="text" id="name" name="name" required>
+            </div>
+            
+            <div class="form-group">
+                <label for="email">您的 Email：</label>
+                <input type="email" id="email" name="email" required>
+            </div>
+            
+            <div class="form-group">
+                <label for="message">您的訊息：</label>
+                <textarea id="message" name="message" rows="6" required></textarea>
+            </div>
+            
+            <div class="form-group">
+                <button type="submit" class="submit-button">送出訊息</button>
+            </div>
+        </form>
+
+    </main>
+    <footer>
+        <p>&copy; 本網站沒有任何冠名贊助播出</p>
+    </footer>
+
+    <script src="midterm.js"></script>
+</body>
+</html>
